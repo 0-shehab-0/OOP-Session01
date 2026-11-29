@@ -18,3 +18,26 @@
 
 
 #endregion
+
+#region Quistion 2
+//Consider the following class: 
+//public class Shipment
+//{
+//    public string Description;
+//    public double Weight;
+//    public decimal DeliveryFee;
+//}
+//a) Identify at least three problems with this design from an encapsulation perspective. 
+//b) How can private fields and public properties improve this design ?
+
+//a_1 Public Fields
+//2 No Data Validation
+//3 No Control Over Data
+
+//b) هنحولهم ل private ونستخدم public properties للوصل اليهم
+
+#endregion
+
+
+
+
